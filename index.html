@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f0e8">
+<title>Ардабек & Айнұр | Тойға шақыру</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Marck+Script&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#f8f5ef;
+ color:#554735;
+ font-family:'Montserrat',sans-serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+section{padding:65px 20px}
+h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:35px;
+ font-weight:500;
+ color:#98794d;
+ margin-bottom:20px;
+}
+p{line-height:1.9;font-size:14px}
+.gold{color:#ad8b59}
+.script{font-family:'Marck Script',cursive}
+.line{
+ width:65px;height:1px;background:#bd9d6c;
+ margin:20px auto;
+}
+.btn{
+ display:inline-block;
+ padding:13px 27px;
+ background:#a68a62;
+ color:white;
+ text-decoration:none;
+ border:0;
+ border-radius:30px;
+ font-size:12px;
+ letter-spacing:1px;
+ cursor:pointer;
+ margin-top:20px;
+}
+.hero{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ padding:35px 20px;
+ background:
+ linear-gradient(#f8f5efcc,#f8f5efcc),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200');
+ background-position:center;
+ background-size:cover;
+}
+.hero small{letter-spacing:4px;font-size:11px}
+.hero h1{
+ font-family:'Marck Script',cursive;
+ font-size:clamp(48px,12vw,75px);
+ color:#98794d;
+ margin:30px 0;
+}
+.hero .date{letter-spacing:3px;font-size:14px}
+.ornament{font-size:28px;color:#b69a70;margin:15px}
+.flower{
+ font-size:35px;color:#b99d75;
+ animation:float 3s infinite ease-in-out;
+}
+@keyframes float{
+ 50%{transform:translateY(-12px) rotate(8deg)}
+}
+.fade{
+ animation:appear 1.5s ease both;
+}
+@keyframes appear{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.music{
+ position:fixed;right:17px;top:17px;
+ z-index:10;
+ background:#a68a62;color:white;
+ border:0;border-radius:50%;
+ width:47px;height:47px;
+ font-size:20px;cursor:pointer;
+ box-shadow:0 3px 12px #0002;
+}
+.intro{max-width:550px;margin:auto}
+.couple{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ max-width:600px;margin:25px auto;
+}
+.couple img{
+ width:100%;height:230px;
+ object-fit:cover;border-radius:100px 100px 8px 8px;
+}
+.countdown{
+ display:flex;justify-content:center;
+ gap:10px;flex-wrap:wrap;margin:30px auto;
+}
+.time{
+ background:#eee5d7;
+ padding:17px 12px;
+ border-radius:12px;
+ min-width:68px;
+}
+.time strong{display:block;font-size:24px;color:#98794d}
+.time span{font-size:9px;letter-spacing:1px}
+.details{
+ max-width:450px;margin:auto;
+ padding:30px 20px;
+ border:1px solid #d8c7aa;
+ border-radius:120px 120px 12px 12px;
+}
+.details .icon{font-size:30px;margin:18px}
+.gallery{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;max-width:600px;margin:auto;
+}
+.gallery img{
+ width:100%;height:220px;
+ object-fit:cover;border-radius:8px;
+}
+.gallery img:nth-child(even){margin-top:25px}
+.map{
+ width:100%;height:300px;
+ border:0;border-radius:12px;
+ margin-top:20px;
+}
+.rsvp{
+ max-width:450px;margin:auto;
+ background:#eee7db;
+ padding:30px 22px;border-radius:15px;
+}
+.rsvp input,.rsvp select{
+ width:100%;padding:14px;
+ margin:9px 0;border:1px solid #d4c3a8;
+ border-radius:7px;background:#fffdf9;
+ font-family:inherit;
+}
+footer{
+ padding:50px 20px;
+ background:#eee7db;
+}
+footer h2{font-family:'Marck Script',cursive}
+@media(max-width:400px){
+ .time{min-width:60px;padding:13px 8px}
+ .gallery img{height:180px}
+}
+</style>
+</head>
+
+<body>
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">♫</button>
+<audio id="music" loop>
+ <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- БАСТЫ БЕТ -->
+<section class="hero">
+ <div class="fade">
+  <div class="flower">❀</div>
+  <small>ҚҰРМЕТТІ ҚОНАҚТАР!</small>
+  <h1>Ардабек<br>& Айнұр</h1>
+  <div class="line"></div>
+  <p>Сіздерді өміріміздегі ең ерекше<br>
+  қуанышымыздың куәсі болуға шақырамыз!</p>
+  <div class="ornament">❦</div>
+  <div class="date">21 • 07 • 2026</div>
+  <p class="script" style="font-size:25px;margin-top:15px">
+   Тойымызға қош келдіңіздер!
+  </p>
+  <a href="#invitation" class="btn">ШАҚЫРУДЫ АШУ ↓</a>
+ </div>
+</section>
+
+<!-- ШАҚЫРУ -->
+<section id="invitation">
+ <div class="intro">
+  <div class="flower">❀</div>
+  <h2>Асқар таудай әке мен аяулы анадан</h2>
+  <p>
+   Екі жүректің бір арнаға тоғысқан,
+   қос тағдырдың бір өмірге жалғасқан
+   қуанышты күнінде сіздерді ортамыздан
+   көргіміз келеді!
+  </p>
+  <div class="line"></div>
+  <h2 class="script" style="font-size:40px">Ардабек & Айнұр</h2>
+  <p>Махаббатымыздың қуанышын бірге бөлісейік!</p>
+ </div>
+</section>
+
+<!-- КЕРІ САНАҚ -->
+<section>
+ <h2>Тойға дейін</h2>
+ <p>Қуанышты күнге дейін қалған уақыт</p>
+ <div class="countdown">
+  <div class="time"><strong id="days">00</strong><span>КҮН</span></div>
+  <div class="time"><strong id="hours">00</strong><span>САҒАТ</span></div>
+  <div class="time"><strong id="minutes">00</strong><span>МИНУТ</span></div>
+  <div class="time"><strong id="seconds">00</strong><span>СЕКУНД</span></div>
+ </div>
+</section>
+
+<!-- ТОЙ МӘЛІМЕТТЕРІ -->
+<section>
+ <h2>Той салтанаты</h2>
+ <div class="details">
+  <div class="icon">❀</div>
+  <p>ТОЙ ИЕЛЕРІ</p>
+  <h2 class="script">Кәрібай & Көгершін</h2>
+  <div class="line"></div>
+  <div class="icon">♧</div>
+  <p>ӨТЕТІН КҮНІ</p>
+  <h2>21 шілде 2026 жыл</h2>
+  <div class="line"></div>
+  <div class="icon">⌖</div>
+  <p>МЕКЕНЖАЙЫ</p>
+  <h2>Ақдәм тойханасы</h2>
+  <p>Цэнгэл сұмыны</p>
+  <p>Қуанышымызға ортақ болыңыздар!</p>
+ </div>
+</section>
+
+<!-- ФОТО -->
+<section>
+ <h2>Біздің сәттеріміз</h2>
+ <p>Естеліктеріміздің бір бөлігі...</p>
+ <div class="gallery">
+  <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=600" alt="Wedding">
+  <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600" alt="Wedding">
+  <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600" alt="Wedding">
+  <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=600" alt="Wedding">
+ </div>
+</section>
+
+<!-- КАРТА -->
+<section>
+ <h2>Той өтетін мекенжай</h2>
+ <p>Сіздерді Ақдәм тойханасында күтеміз!</p>
+ <iframe class="map"
+ src="https://maps.google.com/maps?q=Tsengel%20Mongolia&t=&z=12&ie=UTF8&iwloc=&output=embed"
+ loading="lazy"></iframe>
+ <a class="btn"
+ href="https://www.google.com/maps/search/?api=1&query=Akdam+Tsegel+Mongolia"
+ target="_blank">
+ КАРТАНЫ АШУ
+ </a>
+</section>
+
+<!-- ҚАТЫСУДЫ РАСТАУ -->
+<section>
+ <h2>Қатысуыңызды растаңыз</h2>
+ <p>Тойымызға келетініңізді төменде белгілеуіңізді сұраймыз.</p>
+ <div class="rsvp">
+  <form id="rsvpForm">
+   <input id="guestName" type="text" placeholder="Аты-жөніңіз" required>
+   <select id="attendance" required>
+    <option value="">Қатысуыңызды таңдаңыз</option>
+    <option>Қатысамын</option>
+    <option>Қатыса алмаймын</option>
+   </select>
+   <input id="guestCount" type="number" min="1" max="20" placeholder="Қонақ саны">
+   <button class="btn" type="submit">ЖАУАПТЫ ЖІБЕРУ</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="flower">❀</div>
+ <h2 style="font-size:45px">Ардабек & Айнұр</h2>
+ <div class="line"></div>
+ <p>Ізгі ниетпен күтеміз!</p>
+ <p style="margin-top:20px;font-size:11px">
+  Махаббатпен жасалған ♡
+ </p>
+</footer>
+
+<script>
+// МУЗЫКА
+const music=document.getElementById('music');
+function toggleMusic(){
+ if(music.paused){
+  music.play();
+  document.getElementById('musicBtn').innerHTML='Ⅱ';
+ }else{
+  music.pause();
+  document.getElementById('musicBtn').innerHTML='♫';
+ }
+}
+
+// КЕРІ САНАҚ
+// Той күнін осы жерден өзгертуге болады
+const weddingDate=new Date('2026-07-21T17:00:00+08:00').getTime();
+
+function countdown(){
+ const now=new Date().getTime();
+ const distance=weddingDate-now;
+ if(distance<=0){
+  document.getElementById('days').innerText='00';
+  document.getElementById('hours').innerText='00';
+  document.getElementById('minutes').innerText='00';
+  document.getElementById('seconds').innerText='00';
+  return;
+ }
+ document.getElementById('days').innerText=Math.floor(distance/86400000);
+ document.getElementById('hours').innerText=Math.floor((distance%86400000)/3600000);
+ document.getElementById('minutes').innerText=Math.floor((distance%3600000)/60000);
+ document.getElementById('seconds').innerText=Math.floor((distance%60000)/1000);
+}
+countdown();
+setInterval(countdown,1000);
+
+// ҚАТЫСУДЫ РАСТАУ
+// Google Forms сілтемесін кейін қосамыз
+document.getElementById('rsvpForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('guestName').value;
+ const answer=document.getElementById('attendance').value;
+ const count=document.getElementById('guestCount').value;
+ const message=
+ 'Қонақ: '+name+
+ '\nЖауабы: '+answer+
+ '\nҚонақ саны: '+count;
+ alert('Жауабыңыз дайын!\n\n'+message+
+ '\n\nGoogle Forms сілтемесін қосқаннан кейін жауаптар сақталады.');
+});
+</script>
+
+</body>
+</html>
